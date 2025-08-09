@@ -2,7 +2,17 @@
 
 int main(int argc, char const *argv[])
 {
-    sky::randomizer rd;
-    sky::println(rd.next_int(0, 10), rd.next_double(0, 5), rd.next_float(0, 3));
+    sky::vector<int> nums;
+
+    sky::randomizer rd; // you can also pass a custom seed
+    
+    nums.push_back(rd.next_int(0, 30));
+    nums.push_back(rd.next_int(0, 30));
+    nums.push_back(rd.next_int(0, 30));
+
+    // nums.pop(2); -> int
+
+    sky::println("The numbers are: ", nums.join(" and "));
+
     return 0;
 }
